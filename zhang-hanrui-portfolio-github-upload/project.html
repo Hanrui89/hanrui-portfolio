@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hanrui Zhang | Projects</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">Hanrui Zhang</div>
+    <nav class="nav-links">
+      <a href="index.html">About</a>
+      <a href="research.html">Research</a>
+      <a href="project.html" aria-current="page">Projects</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">☰</button>
+  </header>
+
+  <main>
+    <section class="page-heading">
+      <p class="eyebrow">Selected Workflows</p>
+      <h1>Practical engineering projects behind reliable wearable sensing.</h1>
+    </section>
+
+    <section class="filter-panel" aria-label="Project filters">
+      <div class="filter-group">
+        <label for="categoryFilter">Category</label>
+        <select id="categoryFilter">
+          <option value="all">All</option>
+          <option value="Analysis">Data Analysis</option>
+          <option value="Fabrication">Fabrication</option>
+          <option value="Electronics">Electronics</option>
+          <option value="Clinical">Study Preparation</option>
+          <option value="Internship">Internship</option>
+          <option value="Conference">Conference</option>
+          <option value="Volunteer">Volunteer</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="yearFilter">Year</label>
+        <select id="yearFilter">
+          <option value="all">All</option>
+          <option value="2025">2025</option>
+          <option value="2024">2024</option>
+          <option value="2023">2023</option>
+        </select>
+      </div>
+      <div class="filter-group search-box">
+        <label for="searchInput">Search</label>
+        <input type="text" id="searchInput" placeholder="Keyword..." />
+      </div>
+      <button id="applyFilters" class="submit-button">Submit</button>
+    </section>
+
+    <div class="container">
+      <section id="research-grid">
+        <article class="research-card" data-category="Internship Medical Device" data-year="2023" data-type="Project">
+          <img src="images/research_figures/medtronic.jpg" alt="Medtronic quality engineering internship" />
+          <div class="card-content">
+            <h2 class="project-title">Quality Engineering Intern in Medtronic</h2>
+            <p class="project-description">Quality engineering internship supporting high-reliability medical-device manufacturing and cross-functional quality operations.</p>
+            <div class="tags">
+              <span class="tag">#Internship</span>
+              <span class="tag">#Medtronic</span>
+              <span class="tag">#QualityEngineering</span>
+            </div>
+            <details class="research-detail">
+              <summary>Open details</summary>
+              <p><a href="https://www.medtronic.com/sg-en/our-company/singapore.html" target="_blank" rel="noopener">Medtronic</a> Singapore supports healthcare technologies across medical-device areas including cardiac rhythm and pacing systems.</p>
+              <ul class="detail-list">
+                <li>Supported quality engineering operations for Orion, New3 pacemaker, and electrode-lead product lines, including raw-material quality control and defect follow-up.</li>
+                <li>Coordinated cross-functional Quality Week activities with internal stakeholders and external vendors, strengthening communication between quality, logistics, and manufacturing-support teams.</li>
+              </ul>
+              <div class="resource-links">
+                <a href="https://www.medtronic.com/en-gb/l/patients/treatments-therapies/pacemaker.html" target="_blank" rel="noopener">Medtronic pacemaker information</a>
+                <a href="https://www.medtronic.com/xg-en/healthcare-professionals/products/cardiac-rhythm/pacemakers.html" target="_blank" rel="noopener">Medtronic pacing systems</a>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="research-card" data-category="Conference Volunteer" data-year="2024" data-type="Project">
+          <img src="images/research_figures/icbme.jpg" alt="ICBME 2024 conference volunteer activity" />
+          <div class="card-content">
+            <h2 class="project-title">18th International Conference on Biomedical Engineering 2024 (ICBME 2024)</h2>
+            <p class="project-description">Conference volunteer experience at ICBME 2024, held in Singapore from 9-12 December 2024.</p>
+            <div class="tags">
+              <span class="tag">#Conference</span>
+              <span class="tag">#BiomedicalEngineering</span>
+              <span class="tag">#Volunteer</span>
+            </div>
+            <details class="research-detail">
+              <summary>Open details</summary>
+              <p>Supported the 18th International Conference on Biomedical Engineering 2024 (ICBME 2024), a biomedical engineering conference jointly organised by NUS and the Biomedical Engineering Society (Singapore).</p>
+              <div class="resource-links">
+                <a href="https://ifmbe.org/18th-international-conference-on-biomedical-engineering-icbme-2024-organized-by-the-biomedical-engineering-society-singapore-and-endorsed-by-ifmbe/" target="_blank" rel="noopener">ICBME 2024 official website</a>
+                <a href="https://link.springer.com/book/10.1007/978-3-032-04372-6" target="_blank" rel="noopener">ICBME 2024 Springer proceedings</a>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <article class="research-card" data-category="Volunteer" data-year="2024" data-type="Project">
+          <img src="images/research_figures/senior-volunteer.jpg" alt="Community activities for seniors with SG Cares" />
+          <div class="card-content">
+            <h2 class="project-title">Community Activities for Seniors with SG Cares</h2>
+            <p class="project-description">Community volunteering activity supporting senior engagement and social connection in Singapore.</p>
+            <div class="tags">
+              <span class="tag">#Volunteer</span>
+              <span class="tag">#SGCares</span>
+              <span class="tag">#Community</span>
+            </div>
+            <details class="research-detail">
+              <summary>Open details</summary>
+              <p>Participated in community activities for seniors under the SG Cares movement, contributing to social engagement and community support for older adults.</p>
+              <div class="resource-links">
+                <a href="https://www.mccy.gov.sg/sectors/resilience-and-engagement/sg-cares-movement/" target="_blank" rel="noopener">SG Cares movement</a>
+              </div>
+            </details>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Hanrui Zhang. All rights reserved.</p>
+  </footer>
+  <script src="project.js"></script>
+</body>
+</html>

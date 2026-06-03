@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 420" role="img" aria-labelledby="title desc">
+  <title id="title">Microneedles Advanced Science paper cover</title>
+  <desc id="desc">Paper-style cover for Microneedles at the Forefront of Next Generation Theranostics.</desc>
+  <rect width="1100" height="420" fill="#ffffff"/>
+  <text x="38" y="64" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#000">REVIEW</text>
+  <line x1="38" y1="80" x2="884" y2="80" stroke="#000" stroke-width="1.5"/>
+  <text x="890" y="42" font-family="Arial, sans-serif" font-size="28" font-weight="900" fill="#222">ADVANCED</text>
+  <text x="912" y="72" font-family="Arial, sans-serif" font-size="28" font-weight="900" fill="#222">SCIENCE</text>
+  <line x1="884" y1="76" x2="1038" y2="76" stroke="#222" stroke-width="6"/>
+  <text x="838" y="103" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#223bff">www.advancedscience.com</text>
+  <text x="38" y="176" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#000">Microneedles at the Forefront of Next Generation</text>
+  <text x="38" y="226" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#000">Theranostics</text>
+  <text x="38" y="296" font-family="Arial, sans-serif" font-size="28" font-style="italic" fill="#000">Chan Wang, Yuan Yang, Jiaqi Zhang, Hanrui Zhang, Qian Wang, Shengmei Ma,</text>
+  <text x="38" y="336" font-family="Arial, sans-serif" font-size="28" font-style="italic" fill="#000">Pengfei Zhao,* Zhou Li,* and Yuxin Liu*</text>
+</svg>

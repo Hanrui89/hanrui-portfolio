@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#eef5f4"/>
+  <rect x="120" y="105" width="660" height="300" rx="18" fill="#fff" stroke="#d8e1e6" stroke-width="6"/>
+  <path d="M185 340h535M185 340V150" stroke="#28343b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M210 318c72-10 123-38 172-78 56-45 119-82 212-93 40-5 78-4 114 0" fill="none" stroke="#0f7b7b" stroke-width="10" stroke-linecap="round"/>
+  <g fill="#b35c32">
+    <circle cx="232" cy="312" r="10"/>
+    <circle cx="326" cy="275" r="10"/>
+    <circle cx="430" cy="205" r="10"/>
+    <circle cx="565" cy="160" r="10"/>
+    <circle cx="690" cy="150" r="10"/>
+  </g>
+  <text x="450" y="462" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#28343b">Calibration and Sensitivity</text>
+</svg>

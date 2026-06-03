@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#f8f6f1"/>
+  <rect x="90" y="130" width="180" height="120" rx="18" fill="#fff" stroke="#0f7b7b" stroke-width="6"/>
+  <rect x="90" y="300" width="180" height="90" rx="18" fill="#fff" stroke="#b35c32" stroke-width="6"/>
+  <rect x="365" y="160" width="170" height="170" rx="20" fill="#fff" stroke="#d8e1e6" stroke-width="6"/>
+  <rect x="630" y="125" width="190" height="250" rx="20" fill="#fff" stroke="#0f7b7b" stroke-width="6"/>
+  <path d="M270 190h95M270 345h95M535 245h95" stroke="#28343b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M130 190h90M130 345h90M402 220h96M402 270h96M676 190h96M676 245h96M676 300h96" stroke="#93a7ad" stroke-width="7" stroke-linecap="round"/>
+  <text x="450" y="455" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#28343b">Signal and Timestamp Alignment</text>
+</svg>

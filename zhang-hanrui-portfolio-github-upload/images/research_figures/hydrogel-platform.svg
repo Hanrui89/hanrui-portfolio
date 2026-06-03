@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#f2f8f6"/>
+  <path d="M170 320c130-145 390-156 560-9" fill="none" stroke="#9bd4cc" stroke-width="64" stroke-linecap="round"/>
+  <g stroke="#0f7b7b" stroke-width="6" opacity=".75">
+    <path d="M235 302c44-40 85-40 129 0s87 40 130 0 84-40 128 0"/>
+    <path d="M250 250c44-40 85-40 129 0s87 40 130 0 84-40 128 0"/>
+    <path d="M275 355c44-40 85-40 129 0s87 40 130 0"/>
+  </g>
+  <g fill="#b35c32">
+    <circle cx="290" cy="238" r="14"/>
+    <circle cx="430" cy="316" r="14"/>
+    <circle cx="604" cy="252" r="14"/>
+  </g>
+  <text x="450" y="445" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#28343b">Adhesive Hydrogel Platform</text>
+</svg>
