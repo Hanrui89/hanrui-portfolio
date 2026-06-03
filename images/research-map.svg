@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 520" role="img" aria-labelledby="title desc">
+  <title id="title">Research map</title>
+  <desc id="desc">Connected research topics around bioelectronics.</desc>
+  <rect width="1180" height="520" fill="#ffffff"/>
+  <rect x="30" y="30" width="1120" height="460" rx="18" fill="#f4f7f8" stroke="#d8e1e6"/>
+  <circle cx="590" cy="260" r="92" fill="#0f7b7b"/>
+  <text x="590" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#fff">Bioelectronics</text>
+  <g stroke="#93a7ad" stroke-width="4">
+    <path d="M510 220 260 132"/>
+    <path d="M506 282 255 385"/>
+    <path d="M670 221 930 132"/>
+    <path d="M675 284 930 387"/>
+    <path d="M590 168 590 72"/>
+    <path d="M590 352 590 446"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-weight="700" font-size="25" fill="#28343b">
+    <rect x="105" y="82" width="270" height="86" rx="14" fill="#ffffff" stroke="#d8e1e6"/>
+    <text x="240" y="132" text-anchor="middle">Microfluidic Systems</text>
+    <rect x="80" y="342" width="350" height="86" rx="14" fill="#ffffff" stroke="#d8e1e6"/>
+    <text x="255" y="392" text-anchor="middle">Hydrogel Interfaces</text>
+    <rect x="778" y="82" width="310" height="86" rx="14" fill="#ffffff" stroke="#d8e1e6"/>
+    <text x="933" y="132" text-anchor="middle">Biomaterials</text>
+    <rect x="776" y="342" width="330" height="86" rx="14" fill="#ffffff" stroke="#d8e1e6"/>
+    <text x="941" y="392" text-anchor="middle">Wearable Sensors</text>
+    <rect x="444" y="48" width="292" height="66" rx="14" fill="#ffffff" stroke="#d8e1e6"/>
+    <text x="590" y="89" text-anchor="middle">Ionic Detection</text>
+    <rect x="425" y="412" width="330" height="66" rx="14" fill="#ffffff" stroke="#d8e1e6"/>
+    <text x="590" y="453" text-anchor="middle">Device Integration</text>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#edf5f4"/>
+  <path d="M104 355c132-116 365-122 569-40 66 27 112 57 146 83" fill="none" stroke="#d2b2a5" stroke-width="72" stroke-linecap="round"/>
+  <rect x="255" y="155" width="375" height="185" rx="42" fill="#fff" stroke="#0f7b7b" stroke-width="8"/>
+  <path d="M310 252h80l35-70 70 146 46-76h58" fill="none" stroke="#0f7b7b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="450" y="438" text-anchor="middle" font-family="Arial" font-size="36" font-weight="700" fill="#28343b">Solid-State K+ Sensing</text>
+</svg>

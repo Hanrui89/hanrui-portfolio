@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Fast collection and passive enrichment of epidermal biomarkers</title>
+  <desc id="desc">Wearable patch collecting epidermal biomarkers into an enrichment layer.</desc>
+  <rect width="900" height="520" fill="#f4f8f7"/>
+  <path d="M90 350c122-104 305-116 462-46 82 37 155 43 258 6" fill="none" stroke="#f1c3ad" stroke-width="74" stroke-linecap="round"/>
+  <rect x="250" y="135" width="390" height="150" rx="42" fill="#ffffff" stroke="#0f7b7b" stroke-width="8"/>
+  <rect x="292" y="178" width="306" height="44" rx="22" fill="#d8eeee"/>
+  <path d="M315 200h270" stroke="#0f7b7b" stroke-width="8" stroke-linecap="round" stroke-dasharray="18 18"/>
+  <g fill="#b35c32">
+    <circle cx="350" cy="326" r="10"/>
+    <circle cx="410" cy="300" r="10"/>
+    <circle cx="475" cy="330" r="10"/>
+    <circle cx="535" cy="306" r="10"/>
+  </g>
+  <path d="M350 326 385 230M410 300 430 230M475 330 475 230M535 306 520 230" stroke="#b35c32" stroke-width="5" stroke-linecap="round"/>
+  <path d="M180 118h124M180 156h84M666 112h116M666 150h80" stroke="#9aadb4" stroke-width="8" stroke-linecap="round"/>
+  <text x="450" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#28343b">Passive Biomarker Enrichment</text>
+</svg>

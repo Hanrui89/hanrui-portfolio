@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#eef2f7"/>
+  <g fill="#ffffff" stroke="#0f7b7b" stroke-width="7">
+    <path d="M210 130h80l-40 210z"/>
+    <path d="M350 130h80l-40 210z"/>
+    <path d="M490 130h80l-40 210z"/>
+    <path d="M630 130h80l-40 210z"/>
+  </g>
+  <path d="M170 130h580" stroke="#28343b" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="260" cy="363" r="18" fill="#b35c32"/>
+  <circle cx="408" cy="370" r="13" fill="#0f7b7b"/>
+  <circle cx="520" cy="366" r="16" fill="#b35c32"/>
+  <circle cx="675" cy="370" r="12" fill="#0f7b7b"/>
+  <text x="450" y="444" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#28343b">Microneedle Theranostics</text>
+</svg>
